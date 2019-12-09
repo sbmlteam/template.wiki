@@ -1,7 +1,7 @@
 Procedures
 ----------
 
-* [How to use this template repo](https://github.com/sbmlteam/template/wiki/How-to-use-this-template)
+* [How to create new repos using this template](https://github.com/sbmlteam/template/wiki/How-to-use-this-template)
 * [Checklist](https://github.com/sbmlteam/template/wiki/Checklist)
 
 Tips for maintaining your repository
