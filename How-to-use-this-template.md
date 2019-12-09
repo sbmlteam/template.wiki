@@ -1,5 +1,5 @@
 Create a new repository using this template repository
-======================================================
+------------------------------------------------------
 
 1. Please follow the steps in [this GitHub page](https://help.github.com/en/articles/creating-a-repository-from-a-template) to create a new GitHub repository from this template repository.
 2. Modify the `README.md` file as needed for your project.
