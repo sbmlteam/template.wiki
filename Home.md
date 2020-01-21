@@ -12,4 +12,4 @@ Tips for maintaining your repository
 Miscellaneous notes
 -------------------
 
-* [Lack of green checkmark for code of conduct]()
+* [Lack of green checkmark for code of conduct](https://github.com/sbmlteam/template/wiki/Lack-of-green-checkmark-for-code-of-conduct)
