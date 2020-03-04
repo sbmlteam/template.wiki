@@ -2,6 +2,7 @@ Procedures
 ----------
 
 * [How to create new repos using this template](https://github.com/sbmlteam/template/wiki/How-to-use-this-template)
+* [Additions to make to your repository copy](https://github.com/sbmlteam/template/wiki/Additions-to-make)
 * [Checklist](https://github.com/sbmlteam/template/wiki/Checklist)
 
 Tips for maintaining your repository
